@@ -96,7 +96,7 @@ gateway:
 
   service:
     annotations: {}
-    type: "LoadBalancer"
+    type: "NodePort"
     loadBalancerIP: ""
     loadBalancerSourceRanges: []
     externalTrafficPolicy: ""
