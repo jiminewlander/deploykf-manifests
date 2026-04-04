@@ -59,7 +59,7 @@ minio:
   ## configs for the minio container image
   ##
   image:
-    repository: "docker.io/bitnami/minio"
+    repository: "public.ecr.aws/bitnami/minio"
     tag: "2024.5.10-debian-12-r2"
     pullPolicy: "IfNotPresent"
     pullSecret: ""
